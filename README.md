@@ -2,8 +2,12 @@
 # About me
 
 
-- 🔭 I’m currently working on pipelines to deploy LLMs to work as an anxiety chatbot. I've learned Python and Flask as new skills (I'm a Java developer) doing this while gaining more expertise in Kafka, Elasticsearch, Docker. I would love to showcase the codebase for this project one day but as of now, it is part of my work as a Graduate Research Assistant: Software Developer at Georgia State University, and hence confidential.
-- As a personal project, I am working on Riplcode, a debugging platform where users need to find the root cause analysis of a particular bug in the system to solve a question. Idealized four scenarios so far, including Kafka container crashing due to a buggy code. I envision it to complement Leetcode style interviews in future. Check out the progress so far: https://github.com/arpande97/debug.io
+- 💼 I'm a Software Engineer at **7-Eleven**, building real-time data pipelines and internal AI tooling.
+- ⚡ Migrated a legacy AWS Lambda product catalog ingestion pipeline (3 Kinesis streams, 75M records/day) to **Apache Flink**, eliminating a 6-hour daily processing lag and cutting compute costs by **$70K+/year**.
+- 🗄️ Downsized MongoDB Atlas from M200 (25K IOPS) to M80 (5K IOPS) by offloading lookups to Flink RocksDB state and optimizing query patterns, saving **$80K+/year** (**$150K+/year** total with the Flink migration).
+- 🤖 Built a multi-agent engineering platform on Goose and Omnigent (meta-harness), with an MCP server distributing reusable agent skills org-wide, cutting PR review and feature development time by **50%**.
+- 🎓 Previously: Software Development Engineer at Swan AI Research Lab, Georgia State University (LLM-powered conversational AI for mental health research), and at Mycom (service assurance microservices for Tier 1 telcos like Verizon and T-Mobile).
+- 🛠️ Side project: Riplcode, a debugging platform where you solve challenges by finding the root cause of real-world bugs, like a Kafka container that keeps crashing. Check out the progress so far: https://github.com/arpande97/debug.io
 
 - **Check out my LinkedIn:**  
   <a href="https://www.linkedin.com/in/architpande/">
@@ -15,13 +19,10 @@
     <img src="https://github.com/Medium/medium-logos/blob/master/01_Logo/02_White/PNG/RGB/Medium-Logo-White-RGB%401x.png" width="300px"/>
   </a>
 - Check out my portfolio as well while you're here: https://arpande97.github.io/PersonalWebsite/
-- 🌱 I’m currently preparing for a AWS certification and you can check out a project I did while trying to practice that. Check it out: https://github.com/arpande97/ConsistentHashing
-- 👯 I’m looking to collaborate and look for any Software Development projects that will make me learn something new.
-- 📫 How to reach me: Drop me an email: apande1@student.gsu.edu
-
-- UPDATE: I got my AWS Certified Cloud Practitioner certification: https://www.credly.com/badges/8593c66e-a404-4e6d-9206-948cd07a1d7b/linked_in_profile
-- UPDATE: I attained CKAD: Certified Kubernetes Application Developer certification on June 30, 2024: https://www.credly.com/badges/f807e32c-ec12-4b95-b38d-c86c3d2fbc0b/public_url
-- UPDATE: I got AWS Certified Developer-Associate certified on November 3, 2024: https://www.credly.com/badges/6b96fae2-52b6-45a6-9570-3492c5a840f5
+- 🌱 Distributed systems project: consistent hashing for a distributed cache cluster on AWS: https://github.com/arpande97/ConsistentHashing
+- 👯 I’m looking to collaborate on Software Development projects that will make me learn something new.
+- 📫 How to reach me: Drop me an email: architpande.work@gmail.com
+- 🏅 Certifications: [CKAD](https://www.credly.com/badges/f807e32c-ec12-4b95-b38d-c86c3d2fbc0b/public_url) · [AWS Certified Developer - Associate](https://www.credly.com/badges/6b96fae2-52b6-45a6-9570-3492c5a840f5) · [AWS Certified Cloud Practitioner](https://www.credly.com/badges/8593c66e-a404-4e6d-9206-948cd07a1d7b/linked_in_profile)
 
 
 # Articles
@@ -62,6 +63,8 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/jenkins/jenkins-original.svg" title="Jenkins" alt="Jenkins" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/maven/maven-original-wordmark.svg" title="Maven" alt="Maven" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" title="AWS" alt="AWS" width="70" height="70"/>&nbsp;
+  <img src="https://github.com/devicons/devicon/blob/master/icons/apachekafka/apachekafka-original-wordmark.svg" title="Kafka" alt="Kafka" width="70" height="70"/>&nbsp;
+  <img src="https://cdn.simpleicons.org/apacheflink/E6526F" title="Apache Flink" alt="Apache Flink" width="70" height="70"/>&nbsp;
 
 
 </div>
