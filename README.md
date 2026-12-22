@@ -7,22 +7,11 @@
 - 🗄️ Downsized MongoDB Atlas from M200 (25K IOPS) to M80 (5K IOPS) by offloading lookups to Flink RocksDB state and optimizing query patterns, saving **$80K+/year** (**$150K+/year** total with the Flink migration).
 - 🤖 Built a multi-agent engineering platform on Goose and Omnigent (meta-harness), with an MCP server distributing reusable agent skills org-wide, cutting PR review and feature development time by **50%**.
 - 🎓 Previously: Software Development Engineer at Swan AI Research Lab, Georgia State University (LLM-powered conversational AI for mental health research), and at Mycom (service assurance microservices for Tier 1 telcos like Verizon and T-Mobile).
-- 🛠️ Side project: Riplcode, a debugging platform where you solve challenges by finding the root cause of real-world bugs, like a Kafka container that keeps crashing. Check out the progress so far: https://github.com/arpande97/debug.io
-
-- **Check out my LinkedIn:**  
-  <a href="https://www.linkedin.com/in/architpande/">
-    <img src="https://raw.githubusercontent.com/yushi1007/yushi1007/main/images/linkedin.svg" width="100px"/>
-  </a>  
-
-- **Check out my articles on Medium:**  
-  <a href="https://architpande888.medium.com/">
-    <img src="https://github.com/Medium/medium-logos/blob/master/01_Logo/02_White/PNG/RGB/Medium-Logo-White-RGB%401x.png" width="300px"/>
-  </a>
-- Check out my portfolio as well while you're here: https://arpande97.github.io/PersonalWebsite/
-- 🌱 Distributed systems project: consistent hashing for a distributed cache cluster on AWS: https://github.com/arpande97/ConsistentHashing
-- 👯 I’m looking to collaborate on Software Development projects that will make me learn something new.
-- 📫 How to reach me: Drop me an email: architpande.work@gmail.com
+- 🛠️ Building **[Riplcode](https://github.com/arpande97/debug.io)**, a debugging platform where engineers solve challenges by root-causing real-world production failures, such as a crash-looping Kafka container.
+- 🌐 Built **[consistent hashing for a distributed cache cluster](https://github.com/arpande97/ConsistentHashing)** on AWS (ElastiCache, DynamoDB, CDK).
+- ✍️ I write about distributed systems, cloud and algorithms on [Medium](https://architpande888.medium.com/).
 - 🏅 Certifications: [CKAD](https://www.credly.com/badges/f807e32c-ec12-4b95-b38d-c86c3d2fbc0b/public_url) · [AWS Certified Developer - Associate](https://www.credly.com/badges/6b96fae2-52b6-45a6-9570-3492c5a840f5) · [AWS Certified Cloud Practitioner](https://www.credly.com/badges/8593c66e-a404-4e6d-9206-948cd07a1d7b/linked_in_profile)
+- 📫 [architpande.work@gmail.com](mailto:architpande.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/architpande/) · [Portfolio](https://arpande97.github.io/PersonalWebsite/)
 
 
 # Articles
@@ -47,8 +36,6 @@
   <img src="https://github.com/devicons/devicon/blob/master/icons/java/java-original-wordmark.svg" title="Java" alt="Java" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/spring/spring-original-wordmark.svg" title="Spring" alt="Spring" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/python/python-original-wordmark.svg" title="Python" alt="Python" width="70" height="70"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/css3/css3-plain-wordmark.svg"  title="CSS3" alt="CSS" width="70" height="70"/>&nbsp;
-  <img src="https://github.com/devicons/devicon/blob/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="70" height="70"/>&nbsp;
   <img src="https://github.com/devicons/devicon/blob/master/icons/nodejs/nodejs-original-wordmark.svg" title="NodeJS" alt="NodeJS" width="70" height="70"/>&nbsp;
 
